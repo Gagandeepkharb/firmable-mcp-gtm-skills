@@ -19,6 +19,7 @@ The {{SKILL_COUNT}} GTM skills published on the [Firmable developer marketplace]
 - [Repository layout](#repository-layout)
 - [Keeping the repo in sync](#keeping-the-repo-in-sync)
 - [Links](#links)
+- [Security](#security)
 - [License](#license)
 
 ## Get started in three steps
@@ -134,6 +135,10 @@ The script rewrites `plugins/`, `.claude-plugin/marketplace.json` and `README.md
 - [Firmable developer marketplace](https://developer.firmable.ai/marketplace)
 - [Firmable MCP](https://developer.firmable.ai/products/mcp)
 - [Firmable credits](https://docs.firmable.com/developer/credits.md)
+
+## Security
+
+Skills in this repository are instructions that an AI tool follows with access to the Firmable MCP server, so review a skill before installing it. To report a security problem with a skill or the repository, use the private reporting route in [SECURITY.md](SECURITY.md) rather than opening a public issue.
 
 ## License
 
